@@ -1,0 +1,13 @@
+Chess piece images (wK.png ... bP.png)
+
+Source:   "2D Chess Pack" by Screaming Brain Studios
+URL:      https://opengameart.org/content/2d-chess-pack
+Licence:  CC0 1.0 Universal (Public Domain Dedication)
+          https://creativecommons.org/publicdomain/zero/1.0/
+File:     sbs_-_2d_chess_pack.zip, Isometric/Pieces/{White,Black}/* - Marble 1.png
+
+The author notes that credit is appreciated but not required; it is given here
+and on the app's About screen.
+
+Changes: each piece cut from the 512x512 sprite sheet into its own 128x128 PNG,
+the key colour (black for white pieces, teal #008080 for black pieces) made transparent.
